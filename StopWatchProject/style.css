@@ -1,0 +1,40 @@
+.container {
+    height: 500px;
+    width: 500px;
+    border: 1px solid black;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.zero{
+    font-size: 70px;
+}
+
+button{
+    width: 100px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.start{
+    background-color: rgb(60, 138, 60);
+    border: none;
+    border-radius: 5px;
+}
+
+.stop{
+    background-color: rgb(255, 82, 82);
+    border: none;
+    border-radius: 5px;
+}
+
+.reset{
+    background-color: rgb(44, 158, 224);
+    border: none;
+    border-radius: 5px;
+}
